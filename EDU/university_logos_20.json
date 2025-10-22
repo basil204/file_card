@@ -1,0 +1,89 @@
+{
+  "countries": [
+    {
+      "name": "Vietnam",
+      "universities": [
+        {
+          "name": "Đại học Bách Khoa Hà Nội\n(Hanoi University of Science and Technology)",
+          "logo": "/EDU/VietNam/Đại học Bách Khoa Hà Nội (Hanoi University of Science and Technology).png"
+        },
+        {
+          "name": "Đại học Công nghệ – ĐHQG Hà Nội\n(University of Engineering and Technology – VNU)",
+          "logo": "/EDU/VietNam/Đại học Công nghệ – ĐHQG Hà Nội (University of Engineering and Technology – VNU).jpg"
+        },
+        {
+          "name": "Đại học Dược Hà Nội\n(Hanoi University of Pharmacy)",
+          "logo": "/EDU/VietNam/Đại học Dược Hà Nội (Hanoi University of Pharmacy).jpg"
+        },
+        {
+          "name": "Đại học Duy Tân\n(Duy Tan University)",
+          "logo": "/EDU/VietNam/Đại học Duy Tân (Duy Tan University).png"
+        },
+        {
+          "name": "Đại học Giao thông Vận tải\n(University of Transport and Communications)",
+          "logo": "/EDU/VietNam/Đại học Giao thông Vận tải (University of Transport and Communications).avif"
+        },
+        {
+          "name": "Đại học Khoa học Tự nhiên – ĐHQG HCM\n(University of Science – VNU HCM)",
+          "logo": "/EDU/VietNam/Đại học Khoa học Tự nhiên – ĐHQG HCM (University of Science – VNU HCM).png"
+        },
+        {
+          "name": "Đại học Kiến trúc Hà Nội\n(Hanoi Architectural University)",
+          "logo": "/EDU/VietNam/Đại học Kiến trúc Hà Nội (Hanoi Architectural University).jpg"
+        },
+        {
+          "name": "Đại học Kinh doanh và Công nghệ Hà Nội\n(Hanoi University of Business & Technology)",
+          "logo": "/EDU/VietNam/Đại học Kinh doanh và Công nghệ Hà Nội (Hanoi University of Business & Technology).webp"
+        },
+        {
+          "name": "Đại học Kinh tế Quốc dân\n(National Economics University)",
+          "logo": "/EDU/VietNam/Đại học Kinh tế Quốc dân (National Economics University).jpg"
+        },
+        {
+          "name": "Đại học Mở Hà Nội\n(Hanoi Open University)",
+          "logo": "/EDU/VietNam/Đại học Mở Hà Nội (Hanoi Open University).jpg"
+        },
+        {
+          "name": "Đại học Ngoại thương\n(Foreign Trade University)",
+          "logo": "/EDU/VietNam/Đại học Ngoại thương (Foreign Trade University).jpg"
+        },
+        {
+          "name": "Đại học Nông nghiệp Việt Nam\n(Vietnam National University of Agriculture)",
+          "logo": "/EDU/VietNam/Đại học Nông nghiệp Việt Nam (Vietnam National University of Agriculture).jpg"
+        },
+        {
+          "name": "Đại học Quốc gia Hà Nội\n(Vietnam National University, Hanoi)",
+          "logo": "/EDU/VietNam/Đại học Quốc gia Hà Nội (Vietnam National University, Hanoi).png"
+        },
+        {
+          "name": "Đại học Quốc gia Thành phố Hồ Chí Minh\n(Vietnam National University, Ho Chi Minh City)",
+          "logo": "/EDU/VietNam/Đại học Quốc gia Thành phố Hồ Chí Minh (Vietnam National University, Ho Chi Minh City).jpg"
+        },
+        {
+          "name": "Đại học RMIT Việt Nam\n(RMIT University Vietnam)",
+          "logo": "/EDU/VietNam/Đại học RMIT Việt Nam (RMIT University Vietnam).svg"
+        },
+        {
+          "name": "Đại học Sư phạm Hà Nội\n(Hanoi National University of Education)",
+          "logo": "/EDU/VietNam/Đại học Sư phạm Hà Nội (Hanoi National University of Education).jpg"
+        },
+        {
+          "name": "Đại học Sư phạm Kỹ thuật Hưng Yên\n(Hung Yen University of Technology and Education)",
+          "logo": "/EDU/VietNam/Đại học Sư phạm Kỹ thuật Hưng Yên (Hung Yen University of Technology and Education).jpg"
+        },
+        {
+          "name": "Đại học Tài chính – Marketing\n(University of Finance & Marketing)",
+          "logo": "/EDU/VietNam/Đại học Tài chính – Marketing (University of Finance & Marketing).jpg"
+        },
+        {
+          "name": "Đại học Văn hóa Hà Nội\n(Hanoi University of Culture)",
+          "logo": "/EDU/VietNam/Đại học Văn hóa Hà Nội (Hanoi University of Culture).png"
+        },
+        {
+          "name": "Đại học Y Hà Nội\n(Hanoi Medical University)",
+          "logo": "/EDU/VietNam/Đại học Y Hà Nội (Hanoi Medical University).jpg"
+        }
+      ]
+    }
+  ]
+}
